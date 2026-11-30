@@ -21,7 +21,7 @@ Plus de 15 jeux rapides dans une seule app : seul, à plusieurs sur le même té
 <p align="center">
   <img src="captures/accueil.jpg" alt="L'accueil et le défi du jour" width="230">
   &nbsp;
-  <img src="captures/empilo.jpg" alt="Empilo, en pleine partie" width="230">
+  <img src="captures/empilo-partie.jpg" alt="Empilo, en pleine partie" width="230">
   &nbsp;
   <img src="captures/boutique.jpg" alt="La boutique" width="230">
 </p>
